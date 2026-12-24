@@ -97,7 +97,7 @@
     "@shgysk8zer0/polyfills": "^0.8.4",
     "eslint": "^10.5.0",
     "http-server": "^14.1.1",
-    "rollup": "^4.62.0"
+    "rollup": "^5.1.0"
   },
   "dependencies": {
     "@aegisjsproject/core": "^0.3.0",
